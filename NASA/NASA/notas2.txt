@@ -1,0 +1,28 @@
+analizar correlacion de variables -> PCA? -> hecho por Ximo?
+Correlacion entre variables es peligroso, 
+
+Correlacion del traget con la feature que bsucamos  -> afGraficos de matriz, para ver como de relazonado estan. 
+
+En el report, debemos enseñar que hay una hipotesis, y despues confirmarla, o la contrario, explicar que es lo que hemos hecho, porque pasa, y porque lo usamos o poerque no lo usamnos dentro de nuestro rrbaji opción
+
+tenemos que decidir si queremos ser buenos prediciendo una cierto numero de planetas, o todos, generalizando mas o menos? 
+
+Trget, tenemos que decir bien la razon por la que hemos hecho una transformacion la target, podemos cambair la escalas del target, pero quieiere que expliquemos bien el porque. 
+
+considereare un grupo de variables, o otro, quiere que enseñemos porque eklijo un congunto especifico de features, todo lo que hagamos, queire que tengamos un argunmento detras. 
+SAobretodo para los features, los missing values puede ser un argumento en si mismo (en el data selection) 
+
+Ganancias de ifnormaciom, estimar el poder predictivo de las features, hay metodos ya en sk.learn, nos recomienda buscar por internet 
+(c uanto contribuye cara variable en sí)
+
+no quiere que corteytemos en un sitio porque si, lo que he escrito antes. 
+
+Missing values, las que tienen 85-90% de missing values, si que tiene sentiudo que las cortenmos sin probelma, pero el corte del 25% es demasiado corta.
+
+Si alguna variable no la podemos recontruir porque no hay vecinos, no pasa nada, lo quitamos, y explicamos el porque y ya esta
+
+Podemos decir que este modelo sirve para aquellos planetas que tienen siertas variqables (eg: que esten en un alcance de 1 años luz) y el resto, como esta fuera del scpoe, poder cortarlo 
+
+Scoppe de nuestro propio modelo. (lo de antes)
+
+Phoebe: "Lo pasaria muy mal si tubiera un hijo gay, pero lo acabaria aceptando" "Ximo es mipalabra faborita"
